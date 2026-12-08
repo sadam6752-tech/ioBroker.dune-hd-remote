@@ -5,6 +5,7 @@ const DunePlayer = require('./lib/dune-player');
 const PwaServer = require('./lib/pwa-server');
 const { checkTcpPort, registerTcpPort } = require('./lib/used-resources');
 const DuneNotify = require('./lib/dune-notify');
+const { handleCommand } = require('./lib/commands');
 
 class DuneHdRemote extends utils.Adapter {
     constructor(options = {}) {
@@ -134,7 +135,15 @@ class DuneHdRemote extends utils.Adapter {
     }
 
     async onMessage(obj) {
-        if (!obj || obj.command !== 'testConnection') {
+        if (!obj?.command) {
+            return;
+        }
+        if (obj.command !== 'testConnection') {
+            // Agent commands and `help` (lib/commands.js); testConnection below is admin-only
+            const answer = await handleCommand(this.player, obj.command, obj.message);
+            if (obj.callback) {
+                this.sendTo(obj.from, obj.command, answer, obj.callback);
+            }
             return;
         }
         try {

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "dune-hd-remote",
-    "version": "1.2.14",
+    "version": "1.3.0",
     "news": {
+      "1.3.0": {
+        "en": "New: the adapter describes itself to AI agents (help message) and answers the shared commands tv.remote (press a remote key) and tv.power (switch the player on or to standby) of the ioBroker command catalog.",
+        "de": "Neu: Der Adapter beschreibt sich selbst für KI-Agenten (Nachricht help) und beantwortet die gemeinsamen Befehle tv.remote (Fernbedienungstaste drücken) und tv.power (Player einschalten oder in Standby versetzen) aus dem ioBroker-Befehlskatalog.",
+        "ru": "Новое: адаптер описывает себя для ИИ-агентов (сообщение help) и отвечает на общие команды tv.remote (нажатие кнопки пульта) и tv.power (включение плеера или перевод в режим ожидания) из каталога команд ioBroker.",
+        "pt": "Novo: o adaptador descreve-se a agentes de IA (mensagem help) e responde aos comandos partilhados tv.remote (premir uma tecla do comando) e tv.power (ligar o leitor ou colocá-lo em espera) do catálogo de comandos do ioBroker.",
+        "nl": "Nieuw: de adapter beschrijft zichzelf voor AI-agents (bericht help) en beantwoordt de gedeelde opdrachten tv.remote (een toets van de afstandsbediening indrukken) en tv.power (de speler inschakelen of in stand-by zetten) uit de opdrachtencatalogus van ioBroker.",
+        "fr": "Nouveau : l'adaptateur se décrit aux agents d'IA (message help) et répond aux commandes partagées tv.remote (appuyer sur une touche de la télécommande) et tv.power (allumer le lecteur ou le mettre en veille) du catalogue de commandes d'ioBroker.",
+        "it": "Novità: l'adattatore si descrive agli agenti di IA (messaggio help) e risponde ai comandi condivisi tv.remote (premere un tasto del telecomando) e tv.power (accendere il lettore o metterlo in standby) del catalogo dei comandi di ioBroker.",
+        "es": "Nuevo: el adaptador se describe a los agentes de IA (mensaje help) y responde a los comandos compartidos tv.remote (pulsar una tecla del mando) y tv.power (encender el reproductor o ponerlo en espera) del catálogo de comandos de ioBroker.",
+        "pl": "Nowość: adapter opisuje się agentom AI (wiadomość help) i odpowiada na wspólne polecenia tv.remote (naciśnięcie przycisku pilota) i tv.power (włączenie odtwarzacza lub przełączenie w tryb czuwania) z katalogu poleceń ioBroker.",
+        "uk": "Нове: адаптер описує себе для ШІ-агентів (повідомлення help) і відповідає на спільні команди tv.remote (натискання кнопки пульта) і tv.power (увімкнення плеєра або переведення в режим очікування) з каталогу команд ioBroker.",
+        "zh-cn": "新增：适配器向 AI 代理描述自身（help 消息），并响应 ioBroker 命令目录中的共享命令 tv.remote（按下遥控器按键）和 tv.power（打开播放器或切换到待机）。"
+      },
       "1.2.14": {
         "en": "The port of the PWA remote is declared in the used resources registry of js-controller 8, and a warning is logged when another instance already uses it. Nothing changes on older js-controller versions.",
         "de": "Der Port der PWA-Fernbedienung wird im Register der belegten Ressourcen von js-controller 8 eingetragen, und es wird eine Warnung protokolliert, wenn eine andere Instanz ihn bereits verwendet. Mit älteren js-controller-Versionen ändert sich nichts.",
@@ -80,19 +93,6 @@
         "nl": "Fix: de knop \"Verbinding testen\" in admin gebruikt nu de ingevoerde formulierwaarden en toont een juiste succes- of foutmelding.",
         "uk": "Виправлення: кнопка «Перевірити з'єднання» в адмінці тепер використовує значення, введені у формі, і показує коректне повідомлення про успіх або помилку.",
         "zh-cn": "修复：管理界面中的“测试连接”按钮现在使用表单中当前输入的值，并显示正确的成功或错误消息。"
-      },
-      "1.2.8": {
-        "en": "New: link to the PWA remote control next to the instance in the admin Instances tab.",
-        "de": "Neu: Link zur PWA-Fernbedienung neben der Instanz im Admin-Tab Instanzen.",
-        "ru": "Новое: ссылка на PWA-пульт рядом с инстансом на вкладке «Экземпляры» в админке.",
-        "fr": "Nouveau : lien vers la telecommande PWA a cote de l'instance dans l'onglet Instances de l'admin.",
-        "it": "Novita: link al telecomando PWA accanto all'istanza nella scheda Istanze dell'admin.",
-        "es": "Novedad: enlace al mando PWA junto a la instancia en la pestana Instancias del admin.",
-        "pl": "Nowosc: link do pilota PWA obok instancji w zakladce Instancje w panelu admin.",
-        "pt": "Novo: link para o controle remoto PWA ao lado da instancia na aba Instancias do admin.",
-        "nl": "Nieuw: link naar de PWA-afstandsbediening naast de instantie op het tabblad Instanties in admin.",
-        "uk": "Нове: посилання на PWA-пульт поруч з інстансом на вкладці «Екземпляри» в адмінці.",
-        "zh-cn": "新增：在管理界面“实例”选项卡中实例旁边添加 PWA 遥控器链接。"
       }
     },
     "titleLang": {

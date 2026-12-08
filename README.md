@@ -133,6 +133,8 @@ Errors are answered as `{error, reason}` with `NOT_CONNECTED`, `TIMEOUT`, `BAD_R
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+### 1.3.0
 - New: the adapter describes itself to AI agents (`help` message) and answers the shared commands `tv.remote` and `tv.power`
 - `@iobroker/testing` 6.3.4 (repository checker W0037)
 
@@ -151,9 +153,6 @@ Errors are answered as `{error, reason}` with `NOT_CONNECTED`, `TIMEOUT`, `BAD_R
 - Create the object tree also when no player IP is configured yet
 - README: badge block, changelog trimmed to the last five versions
 - Update transitive dependencies in the lock file (`npm audit fix`)
-
-### 1.2.10
-- Fix the "Test Connection" button: enable messagebox, use the current form values (useNative) and the same status request as the polling
 
 For older changelog entries see [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
